@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-influxdb
-  version: 2.13.0
+  version: "2.13.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_influxdb-${{ version }}.tar.gz
-  sha256: d0a04b5e02a9f78fdb23054366870599ee7e6d173520aecde74380f28a599c1d
+  sha256: c6817f02b23e139b222d958419589f21d3442d0f31239de019f51b86c80230f9
 
 build:
   noarch: python
